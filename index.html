@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+        section{
+            display: flex;
+            background-color: lightblue;
+            border: 2px solid blue;
+            height: 600px;
+            justify-content: space-between;
+            align-items: stretch;
+            flex-wrap: wrap;
+        }
+        article {
+            border: 2px solid green;
+            background-color: fuchsia;
+            padding: 20px;
+            
+        }
+        #art11 {
+            width: 100%;
+        }
+        #art12 {
+            width: 50%;
+        }
+        #art13 {
+            width: 50%;
+        }
+        #contenedor2 {
+            background-color: antiquewhite;
+            height: 300px;
+            border: 2px solid brown;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #contenedor2 h1 {
+            border: 2px solid red;
+        }
+    </style>
+</head>
+<body>
+    <div id="contenedor2">
+        <h1>IES Juan Bosco</h1>
+    </div>
+    <h1>Flexbox</h1>
+    <section>
+        <article id="art11">
+            Articulo 1.1
+        </article>
+        <article id="art12">
+            Articulo 1.2
+        </article>
+        <article id="art13">
+            Articulo 1.3
+        </article>
+    </section>
+    
+   
+</body>
+</html>
